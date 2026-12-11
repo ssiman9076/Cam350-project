@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Cam.Core\Cam.Core.csproj" />
+    <ProjectReference Include="..\Cam.IO.Gerber\Cam.IO.Gerber.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>cam</AssemblyName>
+    <RootNamespace>Cam.Cli</RootNamespace>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Cam.Cli/Cam.Cli.csproj" />
+    <Project Path="src/Cam.Core/Cam.Core.csproj" />
+    <Project Path="src/Cam.IO.Gerber/Cam.IO.Gerber.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Cam.Tests/Cam.Tests.csproj" />
+  </Folder>
+</Solution>
